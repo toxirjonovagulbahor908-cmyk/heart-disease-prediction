@@ -3,7 +3,7 @@
 Binary classification of heart disease (Absence / Presence) from 13 patient features,
 with a small browser demo.
 
-Demo: add your Netlify link here after deploying.
+Demo: https://deft-taiyaki-df9145.netlify.app/
 
 ## Data
 
@@ -50,13 +50,7 @@ threshold 0.35, the largest value with CV recall of at least 0.90.
 ## Demo
 
 `index.html` loads `heart.json` (scaler values and coefficients) and computes the
-probability in the browser. To run it locally:
-
-```
-python -m http.server
-```
-
-then open http://localhost:8000.
+probability in the browser, without a server.
 
 ## Files
 
